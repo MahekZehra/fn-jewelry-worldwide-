@@ -286,9 +286,8 @@ const OurStory = () => {
                     sm:text-3xl
                   "
                 >
-                  It began with a love for timeless fashion,
-                  elegant jewellery, and the beautiful memories
-                  that stay with us forever.
+                  It began with a love for timeless fashion, elegant jewellery,
+                  and the memories we carry in our hearts.
                 </p>
 
               </div>
@@ -317,8 +316,8 @@ const OurStory = () => {
                   <span className="font-semibold text-[#704E59]">
                     F&A Fashion & Jewellery Collection
                   </span>{" "}
-                  was founded in Dubai with a love for timeless
-                  fashion and elegant jewellery.
+                  was founded in Dubai to bring timeless fashion and elegant
+                  jewellery to women who love expressing their individuality.
                 </p>
 
                 {/* NAME MEANING */}
@@ -327,44 +326,33 @@ const OurStory = () => {
                   <span className="font-semibold text-[#704E59]">
                     F&A stands for Fakhar & Amna.
                   </span>{" "}
-                  My sister and I created this brand in loving
-                  memory of our beloved mother, whose love,
-                  strength, and grace remain forever in our hearts.
-                  F&A is our way of keeping a part of her with us
-                  through this special journey.
+                  My sister and I created this brand in loving memory of our
+                  mother. Her love, strength, and grace inspire us,
+                  and F&A is our way of keeping her close on this journey.
                 </p>
 
                 <p>
-                  Her memory is woven into the heart of everything
-                  we create — from the elegance of every design
-                  to the feeling we hope every woman experiences
-                  when she wears a piece from F&A.
+                  Her memory lives in everything we do and in the confidence
+                  and joy we hope every woman feels wearing F&A.
                 </p>
 
                 {/* COLLECTION PHILOSOPHY */}
 
                 <p>
-                  Our collection blends traditional elegance with
-                  modern style, celebrating every woman in her own
-                  unique way.
+                  Our collection brings traditional elegance together with
+                  modern style, celebrating every woman in her own way.
                 </p>
 
                 <p>
-                  From timeless traditional details to modern
-                  statement pieces, F&A was created to celebrate
-                  the many sides of a woman — the effortlessly
-                  elegant, the quietly confident, the romantic,
-                  the bold, and everything in between.
+                  From timeless details to modern statement pieces, we celebrate
+                  every side of a woman — elegant, confident, romantic,
+                  bold, and beautifully unique.
                 </p>
 
                 <p>
-                  We believe jewellery isn't simply about
-                  completing an outfit. Sometimes, it's the
-                  sparkle you reach for before a special evening.
-                  Sometimes, it's the piece that makes you feel
-                  a little more confident. And sometimes, it's
-                  simply something beautiful that makes an
-                  ordinary day feel special.
+                  To us, jewellery is more than an accessory. It's a little
+                  sparkle for special evenings, a touch of confidence,
+                  or something beautiful that brightens an ordinary day.
                 </p>
 
               </div>
@@ -437,22 +425,18 @@ const OurStory = () => {
               >
 
                 <p>
-                  To their stories. Their celebrations. Their
-                  everyday moments. And all the beautiful
-                  versions of themselves they carry within.
+                  We celebrate her stories, her milestones, and all the
+                  beautiful versions of herself.
                 </p>
 
                 <p>
-                  What began in Dubai is now a collection created
-                  to travel beyond borders — bringing together
-                  elegance, tradition and modern glamour, one
-                  beautiful piece at a time.
+                  Born in Dubai, F&A brings elegance, tradition, and modern
+                  glamour together, one thoughtfully chosen piece at a time.
                 </p>
 
                 <p>
-                  Every piece is chosen with the intention of
-                  making you feel special, confident and
-                  beautifully yourself.
+                  Every piece is chosen to help you feel special, confident,
+                  and beautifully yourself.
                 </p>
 
               </div>
