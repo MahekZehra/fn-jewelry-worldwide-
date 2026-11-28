@@ -31,7 +31,7 @@ const categories = [
       "Discover elegant Kundan clutches and statement accessories designed for weddings and special occasions.",
     button: "Shop Kundan Clutches",
     link: "/shop?category=Accessories",
-    image: "/products/kundan-clutch-1.jpg",
+    image: "/04_Royal_Jewel_Clutch.png",
     background:
       "from-[#F4E9D8] via-[#E8D5BA] to-[#D2B88F]",
   },
