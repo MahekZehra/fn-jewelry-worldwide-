@@ -2265,7 +2265,7 @@ const products = [
     category: "Jewellery",
     subCategory: "Traditional Sets",
     origin: "Indian Style",
-    image: "/products/02_Heritage_Torri.png",
+    image: "/products/Heritage Torri Jewelry Collection.webp",
     description:
       "A traditional gold-tone jewellery set with pearl accents, colourful stone detailing and coordinated earrings. Designed to bring an elegant heritage-inspired finish to festive and special-occasion looks.",
     details: {
