@@ -1,4 +1,4 @@
-﻿const products = [
+const products = [
   // =====================================================
   // ACCESSORIES KUNDAN CLUTCHES
   // =====================================================
@@ -2227,6 +2227,123 @@
       material: "Artificial Jewellery, Kundan-Style Stones & Pearl Detailing",
       type: "Traditional Chandbali Jhumka Earrings",
       occasion: "Weddings & Festive Wear",
+    },
+  },
+
+
+  // =====================================================
+  // NEW TRADITIONAL JEWELLERY SETS & KUNDAN CLUTCHES
+  // Images 1–2: Traditional Sets | Images 3–6: Kundan Clutches
+  // All prices are in AED.
+  // =====================================================
+
+  {
+    id: 138,
+    name: "Elegant Choker Set",
+    priceAED: 180,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Traditional Sets",
+    origin: "Indian Style",
+    image: "/products/01_Elegant_Choker_Set.png",
+    description:
+      "An elegant champagne-tone choker set featuring lustrous pearl detailing, warm-toned stones and vibrant multicolour accents, paired with matching earrings. A graceful choice for weddings, festive celebrations and special occasions.",
+    details: {
+      material: "Artificial Stones, Pearl-Style Beads & Gold-Tone Setting",
+      type: "Traditional Choker Set with Matching Earrings",
+      occasion: "Weddings & Festive Wear",
+    },
+  },
+
+  {
+    id: 139,
+    name: "Heritage Torri Set",
+    priceAED: 180,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Traditional Sets",
+    origin: "Indian Style",
+    image: "/products/02_Heritage_Torri.png",
+    description:
+      "A traditional gold-tone jewellery set with pearl accents, colourful stone detailing and coordinated earrings. Designed to bring an elegant heritage-inspired finish to festive and special-occasion looks.",
+    details: {
+      material: "Artificial Stones, Pearl-Style Beads & Gold-Tone Setting",
+      type: "Traditional Jewellery Set",
+      occasion: "Festive Wear & Special Occasions",
+    },
+  },
+
+  {
+    id: 140,
+    name: "Statement Kundan Clutch",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Accessories",
+    subCategory: "Kundan Clutches",
+    image: "/products/03_Statement_Clutch.png",
+    description:
+      "A statement gold-tone clutch embellished with intricate stonework, mirror-inspired detailing and a decorative finish. A striking accessory for weddings, festive occasions and special events.",
+    details: {
+      material: "Embellished Artificial Stones & Gold-Tone Setting",
+      type: "Kundan Clutch",
+      occasion: "Weddings & Festive Occasions",
+    },
+  },
+
+  {
+    id: 141,
+    name: "Royal Jewel Kundan Clutch",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Accessories",
+    subCategory: "Kundan Clutches",
+    image: "/products/04_Royal_Jewel_Clutch.png",
+    description:
+      "A regal gold-tone clutch featuring ornate pearl accents, rich jewel-tone stones and intricate decorative craftsmanship. Perfect for weddings, formal events and festive celebrations.",
+    details: {
+      material: "Embellished Artificial Stones & Pearl-Style Beads",
+      type: "Kundan Clutch",
+      occasion: "Weddings & Special Occasions",
+    },
+  },
+
+  {
+    id: 142,
+    name: "Butterfly Kundan Clutch",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Accessories",
+    subCategory: "Kundan Clutches",
+    image: "/products/05_Butterfly_Clutch.png",
+    description:
+      "A distinctive butterfly-shaped clutch with detailed gold-tone embellishment and sparkling stonework. A playful statement accessory for weddings, parties and festive occasions.",
+    details: {
+      material: "Embellished Artificial Stones & Gold-Tone Setting",
+      type: "Butterfly Kundan Clutch",
+      occasion: "Weddings, Parties & Festive Occasions",
+    },
+  },
+
+  {
+    id: 143,
+    name: "Gold Statement Kundan Clutch",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Accessories",
+    subCategory: "Kundan Clutches",
+    image: "/products/06_Statement_Clutch_Gold.png",
+    description:
+      "An elegant gold statement clutch with intricate embellished detailing and a refined finish. Designed to complement wedding outfits, festive looks and special evening occasions.",
+    details: {
+      material: "Embellished Artificial Stones & Gold-Tone Setting",
+      type: "Kundan Clutch",
+      occasion: "Weddings & Special Occasions",
     },
   },
 
