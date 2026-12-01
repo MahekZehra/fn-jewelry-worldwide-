@@ -2347,5 +2347,159 @@ const products = [
     },
   },
 
+    // NEW F&A COLLECTIVE PRODUCTS
+
+  {
+    id: 144,
+    name: "F&A Collective Statement Earrings",
+    priceAED: 180,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/FA_Collective_Image_09_Original_Logo_TopRight.png",
+    description: "Elegant statement earrings for festive and special occasions.",
+    details: {
+      material: "Artificial Jewellery",
+      type: "Statement Earrings",
+      occasion: "Festive & Special Occasions",
+    },
+  },
+
+  {
+    id: 145,
+    name: "Luxury Statement Bangles",
+    priceAED: 125,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Statement Bangels",
+    image: "/products/Luxury Statement Bracelet Showcase.webp",
+    description: "Elegant statement bangles for special occasions.",
+    details: {
+      material: "Artificial Jewellery",
+      type: "Statement Bangles",
+      occasion: "Festive & Formal Wear",
+    },
+  },
+
+  {
+    id: 146,
+    name: "Emerald Elegance Jewellery Set",
+    priceAED: 200,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Sets",
+    image: "/products/Emerald Elegance Jewellery Set.webp",
+    description: "An elegant jewellery set for special occasions.",
+    details: {
+      material: "Artificial Jewellery",
+      type: "Jewellery Set",
+      occasion: "Festive & Special Occasions",
+    },
+  },
+
+  {
+    id: 147,
+    name: "F&A Collective Jewellery Set",
+    priceAED: 200,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Sets",
+    image: "/products/FA_Collective_Image_06_Corrected.png",
+    description: "An elegant jewellery set for festive styling.",
+    details: {
+      material: "Artificial Jewellery",
+      type: "Sets",
+      occasion: "Festive & Special Occasions",
+    },
+  },
+
+  {
+    id: 148,
+    name: "Heritage Pearl Allah Pendant",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Allah's Pandents",
+    image: "/products/Heritage Pearl Necklace Campaign.webp",
+    description: "An elegant pearl-inspired Allah pendant necklace.",
+    details: {
+      material: "Artificial Jewellery",
+      type: "Allah Pendant",
+      occasion: "Everyday & Special Occasions",
+    },
+  },
+
+  {
+    id: 149,
+    name: "Elegant Allah Calligraphy Pendant",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Allah's Pandents",
+    image: "/products/Elegant Allah Calligraphy Pendant Advertisement.webp",
+    description: "An elegant Allah calligraphy pendant necklace.",
+    details: {
+      material: "Artificial Jewellery",
+      type: "Allah Pendant",
+      occasion: "Everyday & Special Occasions",
+    },
+  },
+
+  {
+    id: 150,
+    name: "F&A Collective Pearl Pendant",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Allah's Pandents",
+    image: "/products/F&A Collective Pearl Pendant Editorial.webp",
+    description: "A graceful pearl pendant necklace.",
+    details: {
+      material: "Artificial Jewellery",
+      type: "Allah Pendant",
+      occasion: "Everyday & Special Occasions",
+    },
+  },
+
+  {
+    id: 151,
+    name: "F&A Collective Allah Pendant",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Allah's Pandents",
+    image: "/products/FA_Collective_Image_02_Corrected.png",
+    description: "An elegant Allah pendant for everyday and special wear.",
+    details: {
+      material: "Artificial Jewellery",
+      type: "Allah Pendant",
+      occasion: "Everyday & Special Occasions",
+    },
+  },
+
+  {
+    id: 152,
+    name: "Pearl Allah Pendant Necklace",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Allah's Pandents",
+    image: "/products/Pearl Allah Pendant Necklace Ad.webp",
+    description: "An elegant pearl Allah pendant necklace.",
+    details: {
+      material: "Artificial Jewellery & Pearl Detailing",
+      type: "Allah Pendant",
+      occasion: "Everyday & Special Occasions",
+    },
+  },
 ];
 export default products;
