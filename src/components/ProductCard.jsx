@@ -412,18 +412,19 @@ const ProductCard = ({ product }) => {
           onClick={handleAddToCart}
           disabled={isUnavailable || alreadyInCart}
           className={`
-            absolute bottom-4 left-4 right-4 z-30
-            flex h-11 items-center justify-center gap-2
-            rounded-full border border-white/60
+            absolute bottom-3 right-3 left-auto z-30
+            flex h-11 w-11 items-center justify-center gap-2
+            rounded-full border border-white/60 p-0
             text-sm font-semibold shadow-md backdrop-blur-md
             transition-all duration-300
+            sm:bottom-4 sm:left-4 sm:right-4 sm:h-11 sm:w-auto sm:px-4
             ${isUnavailable || alreadyInCart
               ? "cursor-not-allowed bg-[#E9E1DC]/95 text-[#806D68]"
               : "bg-white/90 text-[#332724] hover:bg-[#332724] hover:text-white sm:translate-y-3 sm:opacity-0 sm:group-hover:translate-y-0 sm:group-hover:opacity-100"}
           `}
         >
-          <FiShoppingBag className="text-base" />
-          <span>
+          <FiShoppingBag className="text-lg" />
+          <span className="hidden sm:inline">
             {isSoldOut
               ? "Sold Out"
               : isReserved
