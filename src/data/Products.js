@@ -2645,7 +2645,7 @@ const products = [
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
-    subCategory: "Sets",
+    subCategory: "Earrings",
     image: "/products/jewellery-108.jpg",
     description: "Colourful traditional jhumka earrings with ornate detailing.",
     details: {
@@ -2662,7 +2662,7 @@ const products = [
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
-    subCategory: "Statement Bangles",
+    subCategory: "Earrings",
     image: "/products/jewellery-109.jpg",
     description: "Elegant occasion earrings styled for a graceful statement look.",
     details: {
@@ -2679,7 +2679,7 @@ const products = [
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
-    subCategory: "Statement Bangles",
+    subCategory: "Earrings",
     image: "/products/jewellery-110.jpg",
     description: "A pearl and kundan-inspired jewellery set with coordinated details.",
     details: {
@@ -2696,7 +2696,7 @@ const products = [
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
-    subCategory: "Rings",
+    subCategory: "Earrings",
     image: "/products/jewellery-111.jpg",
     description: "Classic ruby-toned statement earrings with traditional detailing.",
     details: {
@@ -2730,7 +2730,7 @@ const products = [
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
-    subCategory: "Earrings",
+    subCategory: "Sets",
     image: "/products/jewellery-113.jpg",
     description: "A floral stone necklace set with coordinated statement accents.",
     details: {
@@ -2747,7 +2747,7 @@ const products = [
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
-    subCategory: "Earrings",
+    subCategory: "Sets",
     image: "/products/jewellery-114.jpg",
     description: "A peacock-blue necklace set with matching earrings and detailed accents.",
     details: {
@@ -2781,7 +2781,7 @@ const products = [
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
-    subCategory: "Earrings",
+    subCategory: "Statement Bangles",
     image: "/products/jewellery-116.jpg",
     description: "A Turkish-inspired bangle with a detailed traditional design.",
     details: {
@@ -2798,7 +2798,7 @@ const products = [
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
-    subCategory: "Earrings",
+    subCategory: "Rings",
     image: "/products/jewellery-117.jpg",
     description: "A bold statement ring featuring an emerald-toned centre detail.",
     details: {
@@ -2815,7 +2815,7 @@ const products = [
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
-    subCategory: "Earrings",
+    subCategory: "Sets",
     image: "/products/jewellery-118.jpg",
     description: "A timeless pearl necklace set with matching earrings and elegant detailing.",
     details: {
@@ -2849,7 +2849,7 @@ const products = [
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
-    subCategory: "Sets",
+    subCategory: "Earrings",
     image: "/products/jewellery-120.jpg",
     description: "Ruby-toned floral statement earrings with ornate gold-tone detailing.",
     details: {
@@ -2866,7 +2866,7 @@ const products = [
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
-    subCategory: "Sets",
+    subCategory: "Statement Bangles",
     image: "/products/jewellery-121.jpg",
     description: "An embellished Turkish-inspired statement bangle with an ornate finish.",
     details: {
