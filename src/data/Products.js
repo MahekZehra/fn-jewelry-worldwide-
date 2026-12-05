@@ -2500,7 +2500,7 @@ const products = [
       type: "Allah Pendant",
       occasion: "Everyday & Special Occasions",
     },
-  },,
+  },
 
   {
     id: 153,
