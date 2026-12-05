@@ -260,7 +260,7 @@ const ProductDetails = () => {
                 type="button"
                 onClick={handleAddToCart}
                 disabled={cannotPurchase || alreadyInCart}
-                className={`flex h-14 w-full items-center justify-center gap-3 rounded-full text-sm font-semibold transition-all duration-300 ${
+                className={`mx-auto flex h-11 w-full max-w-[220px] items-center justify-center gap-2 rounded-full px-5 text-xs font-semibold transition-all duration-300 sm:mx-0 sm:h-14 sm:max-w-none sm:gap-3 sm:px-0 sm:text-sm ${
                   cannotPurchase || alreadyInCart
                     ? "cursor-not-allowed bg-[#E9E1DC] text-[#806D68]"
                     : "bg-black text-white hover:-translate-y-0.5 hover:bg-black/80 hover:shadow-lg active:scale-[0.98]"
