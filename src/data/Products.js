@@ -1,4 +1,4 @@
-const products = [
+﻿const products = [
   // =====================================================
   // ACCESSORIES KUNDAN CLUTCHES
   // =====================================================
@@ -319,7 +319,7 @@ const products = [
   },
 
   // =====================================================
-  // JEWELLERY  — NEW TURKISH COLLECTION
+  // JEWELLERY  â€” NEW TURKISH COLLECTION
   // =====================================================
 
   {
@@ -392,7 +392,7 @@ const products = [
   },
 
   // =====================================================
-  // JEWELLERY  — NEW COLLECTION
+  // JEWELLERY  â€” NEW COLLECTION
   // =====================================================
 
   {
@@ -1789,7 +1789,7 @@ const products = [
   },
 
   // =====================================================
-  // GARMENTS â€” LAWN
+  // GARMENTS Ã¢â‚¬â€ LAWN
   // =====================================================
 
   {
@@ -1839,7 +1839,7 @@ const products = [
   },
 
   // =====================================================
-  // GARMENTS â€” NEW LAWN COLLECTION
+  // GARMENTS Ã¢â‚¬â€ NEW LAWN COLLECTION
   // =====================================================
 
   {
@@ -2098,7 +2098,7 @@ const products = [
 
 
   // =====================================================
-  // NEW JEWELLERY SALE COLLECTION — NOVEMBER 2026
+  // NEW JEWELLERY SALE COLLECTION â€” NOVEMBER 2026
   // All catalogue prices are stored in AED.
   // =====================================================
 
@@ -2233,7 +2233,7 @@ const products = [
 
   // =====================================================
   // NEW TRADITIONAL JEWELLERY SETS & KUNDAN CLUTCHES
-  // Images 1–2: Traditional Sets | Images 3–6: Kundan Clutches
+  // Images 1â€“2: Traditional Sets | Images 3â€“6: Kundan Clutches
   // All prices are in AED.
   // =====================================================
 
@@ -2926,5 +2926,398 @@ const products = [
       occasion: "Special Occasions",
     },
   }
+,{
+    id: 178,
+    name: "Noor-e-Kaaba Calligraphy Pendant",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Allah's Pandents",
+    image: "/products/jewellery-125.jpg",
+    description: "A graceful Allah calligraphy pendant set featuring an elegant blue and gold-toned design, complemented by a delicate pearl-style necklace and matching earrings. A meaningful statement for everyday elegance and special occasions.",
+    details: {
+      material: "Artificial Jewellery, Pearl-Style Beads & Gold-Tone Detailing",
+      type: "Allah Calligraphy Pendant Set",
+      occasion: "Everyday & Special Occasions",
+    },
+  },
+
+  {
+    id: 179,
+    name: "Midnight Noor Allah Pendant Set",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Allah's Pandents",
+    image: "/products/jewellery-126.jpg",
+    description: "An elegant Allah calligraphy pendant design featuring a rich gold-tone finish and a beautifully detailed central motif. Paired with a coordinated necklace and earrings, this set brings timeless charm to meaningful occasion styling.",
+    details: {
+      material: "Artificial Jewellery & Gold-Tone Detailing",
+      type: "Allah Pendant Necklace Set",
+      occasion: "Everyday & Special Occasions",
+    },
+  },
+
+  {
+    id: 180,
+    name: "Royal Kundan Chandbali Earrings",
+    priceAED: 300,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-127.jpg",
+    description: "Luxurious Chandbali earrings featuring intricate Kundan-style embellishment and a graceful traditional silhouette. A statement design created to complement bridal outfits, festive ensembles and grand celebrations.",
+    details: {
+      material: "Pure Kundan Gold Plated",
+      type: "Kundan Chandbali Earrings",
+      occasion: "Bridal, Wedding & Festive Wear",
+    },
+  },
+
+  {
+    id: 181,
+    name: "Royal Ruby Heritage Earrings",
+    priceAED: 300,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-128.jpg",
+    description: "Bold traditional-inspired statement earrings featuring intricate golden detailing and ornate circular motifs. Designed to add a regal finishing touch to festive outfits, wedding looks and evening celebrations.",
+    details: {
+      material: "Artificial Jewellery & Gold-Tone Detailing",
+      type: "Traditional Statement Earrings",
+      occasion: "Weddings & Festive Wear",
+    },
+  },
+
+  {
+    id: 182,
+    name: "Midnight Bloom Botanical Earrings",
+    priceAED: 180,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-129.jpg",
+    description: "Elegant botanical-inspired drop earrings featuring delicate gold-tone leaf detailing and deep blue accents. A distinctive design for adding a graceful touch to both daytime and evening outfits.",
+    details: {
+      material: "Artificial Jewellery & Gold-Tone Detailing",
+      type: "Botanical Drop Earrings",
+      occasion: "Casual, Festive & Evening Wear",
+    },
+  },
+
+  {
+    id: 183,
+    name: "Emerald Ruby Royal Jhumkas",
+    priceAED: 300,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-130.jpg",
+    description: "A beautiful pair of traditional jhumka earrings adorned with colourful stone accents, intricate golden detailing and elegant hanging elements. Perfect for creating a rich traditional look at weddings and festive celebrations.",
+    details: {
+      material: "Artificial Stones & Gold-Tone Detailing",
+      type: "Traditional Jhumka Earrings",
+      occasion: "Weddings & Festive Wear",
+    },
+  },
+
+  {
+    id: 184,
+    name: "Golden Botanical Pearl Earrings",
+    priceAED: 180,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-131.jpg",
+    description: "Delicate botanical-inspired earrings featuring elegant golden floral motifs and pearl-style detailing. A feminine and versatile design for graceful everyday styling and special occasions.",
+    details: {
+      material: "Artificial Jewellery & Pearl-Style Detailing",
+      type: "Floral Pearl Earrings",
+      occasion: "Everyday & Special Occasions",
+    },
+  },
+
+  {
+    id: 185,
+    name: "Royal Multicolour Pearl Necklace Set",
+    priceAED: 350,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Traditional Sets",
+    image: "/products/jewellery-132.jpg",
+    description: "A grand traditional necklace set featuring elaborate golden detailing, colourful stone accents and graceful pearl-style embellishments. A beautiful statement ensemble for weddings, festive celebrations and traditional occasions.",
+    details: {
+      material: "Artificial Stones, Pearl-Style Beads & Gold-Tone Detailing",
+      type: "Traditional Necklace Set",
+      occasion: "Weddings & Festive Wear",
+    },
+  },
+
+  {
+    id: 186,
+    name: "Kundan Pearl Heritage Set",
+    priceAED: 350,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Traditional Sets",
+    image: "/products/jewellery-133.jpg",
+    description: "An elegant traditional jewellery set with a beautifully detailed necklace, matching earrings and coordinated ornamental accents. Its rich gold-tone finish and pearl-inspired detailing make it perfect for wedding and festive styling.",
+    details: {
+      material: "Artificial Stones, Pearl-Style Beads & Gold-Tone Detailing",
+      type: "Traditional Jewellery Set",
+      occasion: "Weddings & Special Occasions",
+    },
+  },
+
+  {
+    id: 187,
+    name: "Noor-e-Zevar Pearl Jhumar",
+    priceAED: 100,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-134.jpg",
+    description: "A striking traditional jhumar-inspired statement design featuring cascading pearl-style embellishments and colourful decorative accents. An eye-catching choice for festive and traditional ensembles.",
+    details: {
+      material: "Artificial Stones & Pearl-Style Beads",
+      type: "Jhumar-Style Statement Earrings",
+      occasion: "Festive & Traditional Wear",
+    },
+  },
+
+  {
+    id: 188,
+    name: "Champagne Crystal Long Earrings",
+    priceAED: 180,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-135.jpg",
+    description: "Elegant long earrings featuring champagne-toned crystal-inspired detailing and a beautifully elongated silhouette. A sophisticated accessory for evening outfits, formal gatherings and special celebrations.",
+    details: {
+      material: "Artificial Crystal-Style Stones & Gold-Tone Detailing",
+      type: "Long Statement Earrings",
+      occasion: "Formal & Evening Wear",
+    },
+  },
+
+  {
+    id: 189,
+    name: "Gold-Plated Turquoise Heritage Earrings",
+    priceAED: 300,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-136.jpg",
+    description: "Ornate statement earrings featuring vibrant turquoise-inspired stones, intricate golden detailing and a traditional heritage silhouette. Designed to bring colour and elegance to wedding and festive looks.",
+    details: {
+      material: "Artificial Stones & Gold-Tone Detailing",
+      type: "Heritage Statement Earrings",
+      occasion: "Weddings & Festive Wear",
+    },
+  },
+
+  {
+    id: 190,
+    name: "Celestial Silver Statement Earrings",
+    priceAED: 100,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-137.jpg",
+    description: "Radiant floral starburst earrings featuring shimmering silver-tone detailing and an elegant crystal-inspired finish. A sophisticated statement accessory for parties, celebrations and evening styling.",
+    details: {
+      material: "Artificial Crystal-Style Stones & Silver-Tone Detailing",
+      type: "Floral Statement Earrings",
+      occasion: "Parties & Special Occasions",
+    },
+  },
+
+  {
+    id: 191,
+    name: "Aqua Crystal Statement Earrings",
+    priceAED: 110,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-138.jpg",
+    description: "Elegant statement earrings featuring luminous aqua-blue rectangular stones framed with sparkling crystal-inspired accents. A graceful choice for adding a fresh pop of colour to party and occasion outfits.",
+    details: {
+      material: "Artificial Aqua Stones & Crystal-Style Accents",
+      type: "Aqua Statement Earrings",
+      occasion: "Parties & Special Occasions",
+    },
+  },
+
+  {
+    id: 192,
+    name: "Royal Chandbali Crystal Earrings",
+    priceAED: 200,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-139.jpg",
+    description: "Beautiful chandelier-style earrings featuring intricate silver-tone embellishment and delicate dangling details. Their timeless traditional-inspired design makes them ideal for weddings and elegant celebrations.",
+    details: {
+      material: "Artificial Stones & Silver-Tone Detailing",
+      type: "Chandbali Statement Earrings",
+      occasion: "Weddings & Festive Wear",
+    },
+  },
+
+  {
+    id: 193,
+    name: "Turquoise Luxe Statement Bangles",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Statement Bangels",
+    image: "/products/jewellery-140.jpg",
+    description: "A bold gold-tone statement bangle featuring elegant turquoise-inspired accents and intricate decorative detailing. Designed to elevate traditional outfits and add a luxurious touch to festive styling.",
+    details: {
+      material: "Artificial Stones & Gold-Tone Detailing",
+      type: "Statement Bangle",
+      occasion: "Festive & Traditional Wear",
+    },
+  },
+
+  {
+    id: 194,
+    name: "Emerald Floral Luxe Earrings",
+    priceAED: 125,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-141.jpg",
+    description: "Elegant floral statement earrings featuring emerald-inspired green accents and sparkling decorative details. A graceful design for adding a refined touch to festive outfits and special occasions.",
+    details: {
+      material: "Artificial Stones & Gold-Tone Detailing",
+      type: "Floral Statement Earrings",
+      occasion: "Festive & Special Occasions",
+    },
+  },
+
+  {
+    id: 195,
+    name: "Blush Pearl Crescent Earrings",
+    priceAED: 125,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-142.jpg",
+    description: "Chic crescent-shaped statement earrings adorned with soft blush-pink accents and pearl-style embellishments. A charming choice for feminine, contemporary and occasion styling.",
+    details: {
+      material: "Artificial Stones & Pearl-Style Detailing",
+      type: "Crescent Statement Earrings",
+      occasion: "Parties & Special Occasions",
+    },
+  },
+
+  {
+    id: 196,
+    name: "Blush Floral Crystal Studs",
+    priceAED: 100,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-143.jpg",
+    description: "Delicate floral stud earrings featuring soft blush-pink crystal-inspired accents arranged in an elegant flower motif. A lovely finishing touch for everyday elegance and special occasions.",
+    details: {
+      material: "Artificial Crystal-Style Stones",
+      type: "Floral Stud Earrings",
+      occasion: "Everyday & Special Occasions",
+    },
+  },
+
+  {
+    id: 197,
+    name: "Pearl & Crystal Golden Hoops",
+    priceAED: 125,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-144.jpg",
+    description: "Elegant golden hoop-style earrings embellished with pearl-inspired accents and sparkling crystal details. A timeless statement design that pairs beautifully with both traditional and modern outfits.",
+    details: {
+      material: "Artificial Stones, Pearl-Style Beads & Gold-Tone Detailing",
+      type: "Statement Hoop Earrings",
+      occasion: "Festive & Formal Wear",
+    },
+  },
+
+  {
+    id: 198,
+    name: "Aqua Green Royal Drop Earrings",
+    priceAED: 200,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-145.jpg",
+    description: "Graceful drop earrings featuring aqua-green stone accents, delicate golden detailing and an elegant elongated silhouette. A sophisticated accessory for celebrations, formal events and evening looks.",
+    details: {
+      material: "Artificial Aqua Stones & Gold-Tone Detailing",
+      type: "Drop Statement Earrings",
+      occasion: "Festive & Evening Wear",
+    },
+  },
+
+  {
+    id: 199,
+    name: "Mint Green Chandbali Earrings",
+    priceAED: 200,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-146.jpg",
+    description: "Beautiful Chandbali-inspired earrings featuring mint-green accents, delicate floral motifs and intricate gold-tone detailing. A graceful statement piece for traditional celebrations and wedding occasions.",
+    details: {
+      material: "Artificial Stones & Gold-Tone Detailing",
+      type: "Chandbali Earrings",
+      occasion: "Weddings & Festive Wear",
+    },
+  },
+
+  {
+    id: 200,
+    name: "Golden Floral Statement Studs",
+    priceAED: 150,
+    salePriceAED: null,
+    onSale: false,
+    category: "Jewellery",
+    subCategory: "Earrings",
+    image: "/products/jewellery-147.jpg",
+    description: "Beautiful floral statement stud earrings featuring intricate golden detailing and a delicate layered flower-inspired design. An elegant finishing touch for festive outfits, parties and special occasions.",
+    details: {
+      material: "Artificial Jewellery & Gold-Tone Detailing",
+      type: "Floral Statement Stud Earrings",
+      occasion: "Festive & Special Occasions",
+    },
+  },
 ];
 export default products;
+
+
+
