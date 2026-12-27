@@ -2726,7 +2726,7 @@ const products = [
   {
     id: 166,
     name: "Floral Stone Necklace Set",
-    priceAED: 100,
+    priceAED: 250,
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
@@ -2743,7 +2743,7 @@ const products = [
   {
     id: 167,
     name: "Peacock Blue Necklace Set",
-    priceAED: 100,
+    priceAED: 250,
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
@@ -2828,7 +2828,7 @@ const products = [
   {
     id: 172,
     name: "Golden Floral Statement Earrings",
-    priceAED: 250,
+    priceAED: 150,
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
@@ -2845,7 +2845,7 @@ const products = [
   {
     id: 173,
     name: "Ruby Floral Statement Earrings",
-    priceAED: 250,
+    priceAED: 150,
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
@@ -2896,7 +2896,7 @@ const products = [
   {
     id: 176,
     name: "Multicolour Kundan Hoop Earrings",
-    priceAED: 60,
+    priceAED: 250,
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
