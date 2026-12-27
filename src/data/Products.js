@@ -1770,7 +1770,7 @@ const products = [
   {
     id: 130,
     name: "Traditional Gold Kada",
-    priceAED: 100,
+    priceAED: 180,
     salePriceAED: null,
     onSale: false,
     category: "Jewellery",
@@ -2106,7 +2106,7 @@ const products = [
     id: 131,
     name: "Emerald Heritage Set",
     priceAED: 225,
-    salePriceAED: 175,
+    salePriceAED: 180,
     onSale: true,
     category: "Jewellery",
     subCategory: "Traditional Sets",
